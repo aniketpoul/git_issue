@@ -7,6 +7,6 @@ public class Employee {
 
 class EmployeeDetails {
     public static void main(String[] args) {
-        System.out.println("Employee class");
+        System.out.println("Employee Details class");
     }
 }
